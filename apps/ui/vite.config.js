@@ -1,4 +1,7 @@
 import { sveltekit } from '@sveltejs/kit/vite';
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 /** @type {import('vite').UserConfig} */
 export default {
@@ -24,4 +27,4 @@ export default {
             allow: ['./src/lib/locales/']
         }
     },
-}
+};
